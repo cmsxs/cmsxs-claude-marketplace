@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cmsxs-claude-marketplace",
+  "description": "Community plugins for Claude Code",
+  "owner": {
+    "name": "cmsxs"
+  },
+  "plugins": [
+    {
+      "name": "craft",
+      "description": "Full SDLC lifecycle tool — from ideation through deployment. Guides features through ideation, planning, implementation, validation, and shipping with persistent state and polished artifacts.",
+      "source": "./plugins/craft",
+      "category": "productivity",
+      "author": {
+        "name": "cmsxs"
+      }
+    }
+  ]
+}
